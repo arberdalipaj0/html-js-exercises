@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <h1>Temperature Conversion: </h1>
+        <input type="number" id="textBox" value="0">
+
+        <input type="radio" id="radioButton1" name="unit">
+        <label>Celsius to Farenhait</label><br>
+
+        <input type="radio" id="radioButton2" name="unit">
+        <label>Farenhait to Celcius</label>
+
+        <button id="myButton" onclick="convert()">Submit</button>
+        <p id="result"></p>
+    </form>
+
+    <script src="tempConversion.js"></script>
+</body>
+
+
+
+<style>
+    body{
+        background-color:lightgrey;
+    }
+    h1{
+        color:lightblue;
+    }
+    form{
+        background-color:white;
+        text-align:center;
+        max-width:350px;
+        margin:auto;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:5px 5px 15px black;
+    }
+
+    #textBox{
+        width:50%;
+        text-align:center;
+        font: size 2em;
+        border:2px solid black;
+        border-radius:4px;
+        margin-bottom:15px;
+
+    }
+
+    label{
+        font-size:1.5em;
+        font-weight:bold;
+    }
+.myButton{
+    margin-top:15px;
+    background-color:red;
+    font-size:1.5em;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    color:white;
+}
+</style>
+</html>
